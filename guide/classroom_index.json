@@ -264,5 +264,12 @@
     "title": "週の無効条件に触れたら何が変わるか",
     "summary": "週の無効条件は、月曜に固定した「前提が崩れるライン」です。水曜はDXY終値 106.59 がライン 106.50 の上で引け、条件3に触れました。見る順番は、まず触れた条件と触れていない条件を分けること、次にドル円 Pivot 162.05 の上か下かです。",
     "figure_url": "https://ira0ma.github.io/warashibe-figures/261217/k.png"
+  },
+  {
+    "date": "2026-12-18",
+    "issue": 40,
+    "title": "タッチと実体抜けの違い",
+    "summary": "ゴールドはR1に触れたが終値は下、シルバーは実体抜け。判定を分けて数える",
+    "figure_url": "https://ira0ma.github.io/warashibe-figures/261218/k.png"
   }
 ]
